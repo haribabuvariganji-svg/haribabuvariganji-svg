@@ -103,7 +103,9 @@ These results describe the tested sample implementation, not production-scale pe
 - Deployed Azure Key Vault `kv-hari-pharma-new26` successfully (verified from Azure deployment confirmation, 2 December 2026).
 - Verified Contributor access inherited from the active subscription and Key Vault Secrets Officer assignment on `kv-hari-pharma-new26` for the project user (2 December 2026).
 - Verified that the SQL reader and audit-writer secrets are present and enabled in Key Vault. Recovered a soft-deleted reader secret without purging it. Secret values and SQL authentication have not yet been tested.
-- **Next:** grant ADF managed identity `Key Vault Secrets User`; reconnect SHIR, create linked services, and restore ingestion pipelines. Identity access and new-environment pipeline executions remain unverified.
+- ADF managed identity `Key Vault Secrets User` assignment reported complete; access test pending.
+- Registered the local self-hosted integration runtime node with the new Azure Data Factory successfully (verified registration confirmation). Runtime online status and SQL connectivity tests are pending.
+- **Next:** verify runtime status, test the Key Vault and SQL linked services, configure storage access, and restore ingestion pipelines. New-environment pipeline executions remain unverified.
 
 ## Five-project roadmap — 28 days, 7 focused hours/day
 
