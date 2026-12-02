@@ -101,7 +101,8 @@ These results describe the tested sample implementation, not production-scale pe
 - Created the private `pharma` container and verified it is available.
 - Created Azure Data Factory `adf-hari-pharma-new26` (resource shown in the new resource group).
 - Deployed Azure Key Vault `kv-hari-pharma-new26` successfully (verified from Azure deployment confirmation, 2 December 2026).
-- **Next:** configure Key Vault RBAC for the user and ADF managed identity; reconnect SHIR, create linked services, and restore ingestion pipelines. These are not yet verified in the new environment.
+- Verified Contributor access inherited from the active subscription and Key Vault Secrets Officer assignment on `kv-hari-pharma-new26` for the project user (2 December 2026).
+- **Next:** create SQL reader and audit-writer secrets; grant ADF managed identity `Key Vault Secrets User`; reconnect SHIR, create linked services, and restore ingestion pipelines. Secret creation, identity access and new-environment pipeline executions remain unverified.
 
 ## Five-project roadmap — 28 days, 7 focused hours/day
 
