@@ -94,6 +94,26 @@ WHERE UpdatedAt > @LastWatermark
 
 These results describe the tested sample implementation, not production-scale performance. This page does not represent untested pipeline stages as completed.
 
+### New Azure environment — verified 2 December 2026
+
+- Created resource group `rg-hari-pharma-dev-new` in an active Azure subscription with authorised project access.
+- Created ADLS Gen2 storage account `stharipharma26new` (Standard LRS, hierarchical namespace enabled).
+- Created the private `pharma` container and verified it is available.
+- **Next:** recreate Azure Data Factory, SHIR connectivity, linked services and ingestion pipelines. These are not yet verified in the new environment.
+
+## Five-project roadmap — 28 days, 7 focused hours/day
+
+| Project | Planned days | Status |
+| --- | ---: | --- |
+| Pharma Enterprise Azure Lakehouse | 5 | In progress |
+| Global Shipping — SFTP and REST API integration | 5 | Planned |
+| Retail Analytics — Microsoft Fabric | 6 | Planned |
+| DocuPulse — Snowflake | 6 | Planned |
+| Real-Time FinTech Streaming — Event Hubs and Delta Lake | 5 | Planned |
+| Final testing, diagrams and documentation | 1 | Planned |
+
+Portfolio projects are independent hands-on work. We will publish tested milestones and keep unimplemented stages labelled as planned.
+
 ## Professional Background
 
 **Tata Consultancy Services | Dec 2021 – Nov 2026**  
