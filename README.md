@@ -99,7 +99,9 @@ These results describe the tested sample implementation, not production-scale pe
 - Created resource group `rg-hari-pharma-dev-new` in an active Azure subscription with authorised project access.
 - Created ADLS Gen2 storage account `stharipharma26new` (Standard LRS, hierarchical namespace enabled).
 - Created the private `pharma` container and verified it is available.
-- **Next:** recreate Azure Data Factory, SHIR connectivity, linked services and ingestion pipelines. These are not yet verified in the new environment.
+- Created Azure Data Factory `adf-hari-pharma-new26` (resource shown in the new resource group).
+- Deployed Azure Key Vault `kv-hari-pharma-new26` successfully (verified from Azure deployment confirmation, 2 December 2026).
+- **Next:** configure Key Vault RBAC for the user and ADF managed identity; reconnect SHIR, create linked services, and restore ingestion pipelines. These are not yet verified in the new environment.
 
 ## Five-project roadmap — 28 days, 7 focused hours/day
 
