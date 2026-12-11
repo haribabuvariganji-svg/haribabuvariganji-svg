@@ -118,19 +118,6 @@ These results describe the tested sample implementation, not production-scale pe
 - Registered the local self-hosted integration runtime node with the new Azure Data Factory successfully. Verified in ADF Studio that both the Azure runtime and the new self-hosted runtime report Running. SQL connectivity has not yet been tested.
 - **Next:** test the Key Vault and SQL linked services, configure storage access, and restore ingestion pipelines. New-environment pipeline executions remain unverified.
 
-## Five-project roadmap — 28 days, 7 focused hours/day
-
-| Project | Planned days | Status |
-| --- | ---: | --- |
-| Pharma Enterprise Azure Lakehouse | 5 | In progress |
-| Global Shipping — SFTP and REST API integration | 5 | Planned |
-| Retail Analytics — Microsoft Fabric | 6 | Planned |
-| DocuPulse — Snowflake | 6 | Planned |
-| Real-Time FinTech Streaming — Event Hubs and Delta Lake | 5 | Planned |
-| Final testing, diagrams and documentation | 1 | Planned |
-
-Portfolio projects are independent hands-on work. We will publish tested milestones and keep unimplemented stages labelled as planned.
-
 ## Connect With Me
 
 [Portfolio](https://rococo-strudel-fe43a0.netlify.app/)  
