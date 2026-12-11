@@ -12,6 +12,17 @@ I'm a Data Engineer based in Hyderabad, India, with about five years of IT exper
 **Data Engineering:** ETL/ELT, metadata-driven pipelines, incremental loading, data quality, dimensional modelling, SCD Type 1/2  
 **Tools:** Python, Git, Azure DevOps, SSMS
 
+## Professional experience
+
+**Tata Consultancy Services · Dec 2021 – Nov 2026**
+
+| Role | Project | Dates | Contribution |
+| --- | --- | --- | --- |
+| Data Engineer | Forecasting, Predictive Analytics & ML Data Pipelines | Jun 2024 – Nov 2026 | Prepared historical training data with data scientists, validated features and compared forecasts with actuals to trace input-data issues. |
+| Data Engineer | Enterprise Lakehouse Modernisation | Oct 2023 – May 2024 | Built Bronze, Silver and Gold layers in Azure Databricks and Delta Lake. Tuned Spark partitions and joins, and published curated datasets to Azure Synapse for Power BI. |
+| ETL Developer | Metadata-Driven ETL Architecture & Integration | Aug 2022 – Sep 2023 | Built reusable Azure Data Factory pipelines for SQL Server and REST APIs, with incremental loads into ADLS Gen2 and source-to-target checks. |
+| Data Analyst | SQL Data Analytics & Business Intelligence | Dec 2021 – Jul 2022 | Built SQL datasets for KPI reporting, tuned queries with indexes and reconciled dashboard inputs against source transactions. |
+
 ## Featured Project — Pharma Enterprise Azure Lakehouse
 
 **Independent hands-on implementation | Status: In progress**
@@ -119,11 +130,6 @@ These results describe the tested sample implementation, not production-scale pe
 | Final testing, diagrams and documentation | 1 | Planned |
 
 Portfolio projects are independent hands-on work. We will publish tested milestones and keep unimplemented stages labelled as planned.
-
-## Professional Background
-
-**Tata Consultancy Services | Dec 2021 – Nov 2026**  
-Domains: Healthcare/Life Sciences and Maritime Logistics
 
 ## Connect With Me
 
