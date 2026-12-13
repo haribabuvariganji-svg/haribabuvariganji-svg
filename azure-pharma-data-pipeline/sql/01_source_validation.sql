@@ -9,3 +9,4 @@ UNION ALL
 SELECT 'Prescriptions', COUNT(*) FROM dbo.Prescriptions
 UNION ALL
 SELECT 'Sales', COUNT(*) FROM dbo.Sales;
+--kiigyuh--
